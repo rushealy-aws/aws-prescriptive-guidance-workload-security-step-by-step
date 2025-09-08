@@ -1,6 +1,6 @@
 # AWS Workload Security Baseline for Early Stage Customers
 
-Welcome! This guide provides a friendly, step-by-step walkthrough of the AWS Prescriptive Guidance for securing your workloads running on AWS. This is the next step after securing your AWS account - now let's secure the applications and infrastructure you build.
+Welcome! This guide provides a friendly, step-by-step walkthrough of the AWS Prescriptive Guidance for securing your workloads running on AWS. This is the next step after securing your AWS account--now let's secure the applications and infrastructure you build.
 
 ## 🎯 What You'll Accomplish
 
